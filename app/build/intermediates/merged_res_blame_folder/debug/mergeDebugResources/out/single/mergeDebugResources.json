@@ -1,0 +1,94 @@
+[
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/drawable_ic_launcher_background.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/menu_menu_main.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/menu/menu_main.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/layout_item_application.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/layout/item_application.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/layout_activity_main.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/drawable_ic_add.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/drawable/ic_add.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/layout_activity_add_edit.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/layout/activity_add_edit.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/drawable_bg_status_badge.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/drawable/bg_status_badge.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/layout_activity_login.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/layout/activity_login.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-debug-44:/drawable_ic_back.xml.flat",
+        "source": "/Users/mahboobhouse/.gradle/daemon/9.1.0/edu.uol.internshiptracker.app-main-46:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "edu.uol.internshiptracker.app-debug-44:/layout_activity_main.xml.flat",
+        "source": "edu.uol.internshiptracker.app-main-46:/layout/activity_main.xml"
+    }
+]

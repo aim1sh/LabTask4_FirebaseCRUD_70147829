@@ -1,0 +1,600 @@
+-- Merging decision tree log ---
+manifest
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:2:1-33:12
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:2:1-33:12
+MERGED from [com.google.android.material:material:1.12.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0c6224b54f042daa9d30af20c4f2a5dc/transformed/material-1.12.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e786d0fcc008e488810ee395fef3d20/transformed/constraintlayout-2.1.4/AndroidManifest.xml:2:1-11:12
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a9fe543801de5ab30c5702c983b5e45a/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/270f8b1766b31f650101ea80e9eaf233/transformed/appcompat-1.7.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2873b577620b5b2b03dc3c1b438b441f/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00380074c2f772855c8db600e00a4324/transformed/recyclerview-1.3.2/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:17:1-75:12
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:15:1-38:12
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7e77a5db167befc6e7fc74326fcca4fa/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:17:1-44:12
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:17:1-40:12
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/eb4cc73c1b52cd8e9f2985e5d524d30d/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:2:1-11:12
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9fde3067699bdc74415e23ecdff9a1ba/transformed/integrity-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/96d3c57e3eb369aeebefafeef2de0a86/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:15:1-41:12
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3a39da8151ca2bf7ee79fdf3edd58339/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:15:1-23:12
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3cce12b7d3b8422a9e293c2665ac91ab/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:2:1-9:12
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/69ed270a9bbb2d2947b17675d1a5185d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:2:1-10:12
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/93286adfc4f15f090500449f0c284764/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:16:1-24:12
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3161f9dc46e02e0f991839e39b718a8b/transformed/datastore-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/990db7aedcb72c472c35ba4a0a7035b0/transformed/datastore-preferences-core-release/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8bcc7bd28edf20d7bfe240e72d570f20/transformed/datastore-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9de5fa1cc47c9bd67d13028cbe4745b0/transformed/datastore-preferences-release/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.activity:activity:1.8.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/052882e40ac708952faf2df4ea2006c0/transformed/activity-1.8.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/6ae24885d9fbfa3fb1d18807a4994943/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.transition:transition:1.5.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8afdb050f930065d69ac23beda69d741/transformed/transition-1.5.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c105eb3b626b1ddee9505a7194d485ce/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/748509f224c680d272fc36ee0f878674/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.loader:loader:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/37cd6306429e61b96a96e8de0e1b0634/transformed/loader-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/23babe62ef29b7b931335ef0cfae3981/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7b959343a54ecbeaa967881a225be47a/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:17:1-35:12
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4dc6e9e322b13b2e9361b34df9d9f5a8/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d3bf708c17c685d6ee9ce8baf103e4f1/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/268624387b3a60d39781c11777bd8495/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0d1d1345ea3c42259c0b9d17e6fe9c2e/transformed/savedstate-1.2.1/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2597bd5a77dbbe5fd8ad41a3ff231037/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:2:1-6:12
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:16:1-26:12
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5322c8115a1ddcad0d376ee5de73d542/transformed/fragment-1.5.4/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b507304fd56824856fc80510906414df/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:17:1-23:12
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a33e3d2a3ea07c2b9bf2824576eef291/transformed/core-ktx-1.13.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a64bb144820dd9012193fef0e1339887/transformed/drawerlayout-1.1.1/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5fa48c1f926c137ae61cb9d670ff6752/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/cc1b60e97166a6cb980016110a447ec1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/e4f3688236f7ff2d12c00f15aea33b6e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/901e94862eaef450af387410a24a58e2/transformed/viewpager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.customview:customview:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0699d5c397267e04013a0d5fcd841d28/transformed/customview-1.1.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.browser:browser:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/38583c850cc29ce4cbfaeded2f781227/transformed/browser-1.4.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:17:1-30:12
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/da89baae49639a7176670cdc0f435b3d/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:2:1-7:12
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b39d261a0a576f17cd2f57da21fca248/transformed/googleid-1.1.0/AndroidManifest.xml:2:1-7:12
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0b0f208e7b43941fd78fc2b36930b0c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:17:1-55:12
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10c88ed2d5fb829ae0be7eb1c9fda0f/transformed/cardview-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4877e4ed8e8adfcb8cba439a5a24f142/transformed/interpolator-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/f19dc7a22265b5839194bbd1c2942be2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:17:1-27:12
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:17:1-33:12
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10e8d43911e4b7fec0a45eb308427c8/transformed/tracing-1.0.0/AndroidManifest.xml:17:1-24:12
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d8a25a9710f133975e344b7f3e397e9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/493a1415be2603e8b9f9f9d5d6b06fc9/transformed/firebase-components-19.0.0/AndroidManifest.xml:15:1-20:12
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a6bc4f6273890450589aa85e954319e3/transformed/core-runtime-2.2.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/bed5a1a61f41ca6acc6f74c26c971bbf/transformed/documentfile-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [androidx.print:print:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00171b9b682e358d16cc2bab861fcb03/transformed/print-1.0.0/AndroidManifest.xml:17:1-22:12
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:2:1-21:12
+	package
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+	android:versionName
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+	android:versionCode
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+	xmlns:android
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:4:5-67
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:25:5-67
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:23:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:7:5-67
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:4:22-64
+application
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:6:5-31:19
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:6:5-31:19
+MERGED from [com.google.android.material:material:1.12.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0c6224b54f042daa9d30af20c4f2a5dc/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [com.google.android.material:material:1.12.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0c6224b54f042daa9d30af20c4f2a5dc/transformed/material-1.12.0/AndroidManifest.xml:22:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e786d0fcc008e488810ee395fef3d20/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e786d0fcc008e488810ee395fef3d20/transformed/constraintlayout-2.1.4/AndroidManifest.xml:9:5-20
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:28:5-73:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:25:5-36:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:25:5-36:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:23:5-42:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:22:5-38:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9fde3067699bdc74415e23ecdff9a1ba/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9fde3067699bdc74415e23ecdff9a1ba/transformed/integrity-1.3.0/AndroidManifest.xml:5:5-6:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/96d3c57e3eb369aeebefafeef2de0a86/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/96d3c57e3eb369aeebefafeef2de0a86/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:22:5-39:19
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3a39da8151ca2bf7ee79fdf3edd58339/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3a39da8151ca2bf7ee79fdf3edd58339/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:21:5-20
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/69ed270a9bbb2d2947b17675d1a5185d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/69ed270a9bbb2d2947b17675d1a5185d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:7:5-8:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:19:5-23:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:23:5-33:19
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2597bd5a77dbbe5fd8ad41a3ff231037/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2597bd5a77dbbe5fd8ad41a3ff231037/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:5:5-20
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:20:5-24:19
+MERGED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:28:5-89
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:23:5-53:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/f19dc7a22265b5839194bbd1c2942be2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/f19dc7a22265b5839194bbd1c2942be2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:24:5-25:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:25:5-31:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:11:5-19:19
+	android:extractNativeLibs
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+	android:appComponentFactory
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:28:18-86
+	android:supportsRtl
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:11:9-35
+	android:label
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:9:9-41
+	android:roundIcon
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:10:9-54
+	android:icon
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:8:9-43
+	android:allowBackup
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:7:9-35
+	android:theme
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:12:9-58
+activity#edu.uol.internshiptracker.LoginActivity
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:14:9-21:20
+	android:exported
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:16:13-36
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:15:13-42
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:17:13-20:29
+action#android.intent.action.MAIN
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:18:17-69
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:18:25-66
+category#android.intent.category.LAUNCHER
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:19:17-77
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:19:27-74
+activity#edu.uol.internshiptracker.MainActivity
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:23:9-25:40
+	android:exported
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:25:13-37
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:24:13-41
+activity#edu.uol.internshiptracker.AddEditActivity
+ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:27:9-30:58
+	android:parentActivityName
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:30:13-55
+	android:exported
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:29:13-37
+	android:name
+		ADDED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml:28:13-44
+uses-sdk
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+MERGED from [com.google.android.material:material:1.12.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0c6224b54f042daa9d30af20c4f2a5dc/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.material:material:1.12.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0c6224b54f042daa9d30af20c4f2a5dc/transformed/material-1.12.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e786d0fcc008e488810ee395fef3d20/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.constraintlayout:constraintlayout:2.1.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e786d0fcc008e488810ee395fef3d20/transformed/constraintlayout-2.1.4/AndroidManifest.xml:5:5-7:41
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a9fe543801de5ab30c5702c983b5e45a/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat-resources:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a9fe543801de5ab30c5702c983b5e45a/transformed/appcompat-resources-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/270f8b1766b31f650101ea80e9eaf233/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.appcompat:appcompat:1.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/270f8b1766b31f650101ea80e9eaf233/transformed/appcompat-1.7.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2873b577620b5b2b03dc3c1b438b441f/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.viewpager2:viewpager2:1.1.0-beta02] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2873b577620b5b2b03dc3c1b438b441f/transformed/viewpager2-1.1.0-beta02/AndroidManifest.xml:5:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00380074c2f772855c8db600e00a4324/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.recyclerview:recyclerview:1.3.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00380074c2f772855c8db600e00a4324/transformed/recyclerview-1.3.2/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:21:5-23:151
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:18:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7e77a5db167befc6e7fc74326fcca4fa/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7e77a5db167befc6e7fc74326fcca4fa/transformed/credentials-1.2.0-rc01/AndroidManifest.xml:5:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:21:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/eb4cc73c1b52cd8e9f2985e5d524d30d/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-api-phone:18.0.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/eb4cc73c1b52cd8e9f2985e5d524d30d/transformed/play-services-auth-api-phone-18.0.2/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9fde3067699bdc74415e23ecdff9a1ba/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.android.play:integrity:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9fde3067699bdc74415e23ecdff9a1ba/transformed/integrity-1.3.0/AndroidManifest.xml:4:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/96d3c57e3eb369aeebefafeef2de0a86/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-auth-interop:20.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/96d3c57e3eb369aeebefafeef2de0a86/transformed/firebase-auth-interop-20.0.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:19:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3a39da8151ca2bf7ee79fdf3edd58339/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-appcheck-interop:17.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3a39da8151ca2bf7ee79fdf3edd58339/transformed/firebase-appcheck-interop-17.1.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3cce12b7d3b8422a9e293c2665ac91ab/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.firebase:firebase-database-collection:18.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3cce12b7d3b8422a9e293c2665ac91ab/transformed/firebase-database-collection-18.0.1/AndroidManifest.xml:5:5-7:41
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/69ed270a9bbb2d2947b17675d1a5185d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-fido:20.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/69ed270a9bbb2d2947b17675d1a5185d/transformed/play-services-fido-20.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/93286adfc4f15f090500449f0c284764/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-auth-base:18.0.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/93286adfc4f15f090500449f0c284764/transformed/play-services-auth-base-18.0.4/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3161f9dc46e02e0f991839e39b718a8b/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3161f9dc46e02e0f991839e39b718a8b/transformed/datastore-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/990db7aedcb72c472c35ba4a0a7035b0/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-preferences-core-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/990db7aedcb72c472c35ba4a0a7035b0/transformed/datastore-preferences-core-release/AndroidManifest.xml:5:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8bcc7bd28edf20d7bfe240e72d570f20/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8bcc7bd28edf20d7bfe240e72d570f20/transformed/datastore-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9de5fa1cc47c9bd67d13028cbe4745b0/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.datastore:datastore-preferences-android:1.1.7] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9de5fa1cc47c9bd67d13028cbe4745b0/transformed/datastore-preferences-release/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/052882e40ac708952faf2df4ea2006c0/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.activity:activity:1.8.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/052882e40ac708952faf2df4ea2006c0/transformed/activity-1.8.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/6ae24885d9fbfa3fb1d18807a4994943/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2-views-helper:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/6ae24885d9fbfa3fb1d18807a4994943/transformed/emoji2-views-helper-1.3.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:21:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8afdb050f930065d69ac23beda69d741/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.transition:transition:1.5.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/8afdb050f930065d69ac23beda69d741/transformed/transition-1.5.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c105eb3b626b1ddee9505a7194d485ce/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.dynamicanimation:dynamicanimation:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c105eb3b626b1ddee9505a7194d485ce/transformed/dynamicanimation-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/748509f224c680d272fc36ee0f878674/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.legacy:legacy-support-core-utils:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/748509f224c680d272fc36ee0f878674/transformed/legacy-support-core-utils-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/37cd6306429e61b96a96e8de0e1b0634/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.loader:loader:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/37cd6306429e61b96a96e8de0e1b0634/transformed/loader-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/23babe62ef29b7b931335ef0cfae3981/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/23babe62ef29b7b931335ef0cfae3981/transformed/lifecycle-livedata-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7b959343a54ecbeaa967881a225be47a/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/7b959343a54ecbeaa967881a225be47a/transformed/lifecycle-viewmodel-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:21:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4dc6e9e322b13b2e9361b34df9d9f5a8/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-livedata-core:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4dc6e9e322b13b2e9361b34df9d9f5a8/transformed/lifecycle-livedata-core-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d3bf708c17c685d6ee9ce8baf103e4f1/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-runtime:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d3bf708c17c685d6ee9ce8baf103e4f1/transformed/lifecycle-runtime-2.6.2/AndroidManifest.xml:5:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/268624387b3a60d39781c11777bd8495/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.lifecycle:lifecycle-viewmodel-savedstate:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/268624387b3a60d39781c11777bd8495/transformed/lifecycle-viewmodel-savedstate-2.6.2/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0d1d1345ea3c42259c0b9d17e6fe9c2e/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [androidx.savedstate:savedstate:1.2.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0d1d1345ea3c42259c0b9d17e6fe9c2e/transformed/savedstate-1.2.1/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2597bd5a77dbbe5fd8ad41a3ff231037/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-tasks:18.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/2597bd5a77dbbe5fd8ad41a3ff231037/transformed/play-services-tasks-18.4.0/AndroidManifest.xml:4:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:18:5-43
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5322c8115a1ddcad0d376ee5de73d542/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.fragment:fragment:1.5.4] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5322c8115a1ddcad0d376ee5de73d542/transformed/fragment-1.5.4/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b507304fd56824856fc80510906414df/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.customview:customview-poolingcontainer:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b507304fd56824856fc80510906414df/transformed/customview-poolingcontainer-1.0.0/AndroidManifest.xml:20:5-21:38
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a33e3d2a3ea07c2b9bf2824576eef291/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.core:core-ktx:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a33e3d2a3ea07c2b9bf2824576eef291/transformed/core-ktx-1.13.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a64bb144820dd9012193fef0e1339887/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.drawerlayout:drawerlayout:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a64bb144820dd9012193fef0e1339887/transformed/drawerlayout-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5fa48c1f926c137ae61cb9d670ff6752/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.coordinatorlayout:coordinatorlayout:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/5fa48c1f926c137ae61cb9d670ff6752/transformed/coordinatorlayout-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/cc1b60e97166a6cb980016110a447ec1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable-animated:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/cc1b60e97166a6cb980016110a447ec1/transformed/vectordrawable-animated-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/e4f3688236f7ff2d12c00f15aea33b6e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.vectordrawable:vectordrawable:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/e4f3688236f7ff2d12c00f15aea33b6e/transformed/vectordrawable-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/901e94862eaef450af387410a24a58e2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.viewpager:viewpager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/901e94862eaef450af387410a24a58e2/transformed/viewpager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.customview:customview:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0699d5c397267e04013a0d5fcd841d28/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.customview:customview:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0699d5c397267e04013a0d5fcd841d28/transformed/customview-1.1.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/38583c850cc29ce4cbfaeded2f781227/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.browser:browser:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/38583c850cc29ce4cbfaeded2f781227/transformed/browser-1.4.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/da89baae49639a7176670cdc0f435b3d/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.annotation:annotation-experimental:1.4.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/da89baae49639a7176670cdc0f435b3d/transformed/annotation-experimental-1.4.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b39d261a0a576f17cd2f57da21fca248/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [com.google.android.libraries.identity.googleid:googleid:1.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/b39d261a0a576f17cd2f57da21fca248/transformed/googleid-1.1.0/AndroidManifest.xml:5:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0b0f208e7b43941fd78fc2b36930b0c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cursoradapter:cursoradapter:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/0b0f208e7b43941fd78fc2b36930b0c0/transformed/cursoradapter-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:21:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10c88ed2d5fb829ae0be7eb1c9fda0f/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.cardview:cardview:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10c88ed2d5fb829ae0be7eb1c9fda0f/transformed/cardview-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4877e4ed8e8adfcb8cba439a5a24f142/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.interpolator:interpolator:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/4877e4ed8e8adfcb8cba439a5a24f142/transformed/interpolator-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/f19dc7a22265b5839194bbd1c2942be2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.versionedparcelable:versionedparcelable:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/f19dc7a22265b5839194bbd1c2942be2/transformed/versionedparcelable-1.1.1/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:21:5-23:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10e8d43911e4b7fec0a45eb308427c8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.tracing:tracing:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c10e8d43911e4b7fec0a45eb308427c8/transformed/tracing-1.0.0/AndroidManifest.xml:20:5-22:41
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d8a25a9710f133975e344b7f3e397e9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.localbroadcastmanager:localbroadcastmanager:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d8a25a9710f133975e344b7f3e397e9b/transformed/localbroadcastmanager-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/493a1415be2603e8b9f9f9d5d6b06fc9/transformed/firebase-components-19.0.0/AndroidManifest.xml:18:5-44
+MERGED from [com.google.firebase:firebase-components:19.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/493a1415be2603e8b9f9f9d5d6b06fc9/transformed/firebase-components-19.0.0/AndroidManifest.xml:18:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a6bc4f6273890450589aa85e954319e3/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.arch.core:core-runtime:2.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a6bc4f6273890450589aa85e954319e3/transformed/core-runtime-2.2.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/bed5a1a61f41ca6acc6f74c26c971bbf/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.documentfile:documentfile:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/bed5a1a61f41ca6acc6f74c26c971bbf/transformed/documentfile-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00171b9b682e358d16cc2bab861fcb03/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [androidx.print:print:1.0.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/00171b9b682e358d16cc2bab861fcb03/transformed/print-1.0.0/AndroidManifest.xml:20:5-44
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+MERGED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:7:5-9:41
+	tools:overrideLibrary
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:23:9-148
+	android:targetSdkVersion
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from /Users/mahboobhouse/mad-a3/UOLInternshipTracker/app/src/main/AndroidManifest.xml
+uses-permission#android.permission.ACCESS_NETWORK_STATE
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:26:5-79
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:22:5-79
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:22:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+MERGED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:8:5-79
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:26:22-76
+activity#com.google.firebase.auth.internal.GenericIdpActivity
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:29:9-46:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:31:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:32:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:34:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:30:13-80
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:genericidp
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:35:13-45:29
+action#android.intent.action.VIEW
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:36:17-69
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:36:25-66
+category#android.intent.category.DEFAULT
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:38:17-76
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:38:27-73
+category#android.intent.category.BROWSABLE
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:39:17-78
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:39:27-75
+data
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:41:17-44:51
+	android:path
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:43:21-37
+	android:host
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:42:21-49
+	android:scheme
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:44:21-48
+activity#com.google.firebase.auth.internal.RecaptchaActivity
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:47:9-64:20
+	android:excludeFromRecents
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:49:13-46
+	android:launchMode
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:51:13-44
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:50:13-36
+	android:theme
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:52:13-72
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:48:13-79
+intent-filter#action:name:android.intent.action.VIEW+category:name:android.intent.category.BROWSABLE+category:name:android.intent.category.DEFAULT+data:host:firebase.auth+data:path:/+data:scheme:recaptcha
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:53:13-63:29
+service#com.google.firebase.components.ComponentDiscoveryService
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:66:9-72:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:26:9-35:19
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:30:9-38:19
+MERGED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:30:9-38:19
+	android:exported
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:68:13-37
+	tools:targetApi
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:34:13-32
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:32:13-43
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:67:13-84
+meta-data#com.google.firebase.components:com.google.firebase.auth.FirebaseAuthRegistrar
+ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:69:13-71:85
+	android:value
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:71:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-auth:24.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/66efbc2a7292a9fc13a1fa0d27e6400a/transformed/firebase-auth-24.2.0/AndroidManifest.xml:70:17-109
+meta-data#com.google.firebase.components:com.google.firebase.database.FirebaseDatabaseKtxRegistrar
+ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:29:13-31:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:31:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:30:17-120
+meta-data#com.google.firebase.components:com.google.firebase.database.DatabaseRegistrar
+ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:32:13-34:85
+	android:value
+		ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:34:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-database:22.0.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/a8e864d1ed60088fbc9b904f18f226f2/transformed/firebase-database-22.0.1/AndroidManifest.xml:33:17-109
+service#androidx.credentials.playservices.CredentialProviderMetadataHolder
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:24:9-32:19
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:26:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:27:13-37
+	tools:ignore
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:28:13-60
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:25:13-94
+meta-data#androidx.credentials.CREDENTIAL_PROVIDER_KEY
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:29:13-31:104
+	android:value
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:31:17-101
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:30:17-76
+activity#androidx.credentials.playservices.HiddenActivity
+ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:34:9-41:20
+	android:fitsSystemWindows
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:39:13-45
+	android:enabled
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:38:13-37
+	android:configChanges
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:36:13-87
+	android:theme
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:40:13-48
+	android:name
+		ADDED from [androidx.credentials:credentials-play-services-auth:1.2.0-rc01] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/1e63bef4120247690c0cdd842d5f6365/transformed/credentials-play-services-auth-1.2.0-rc01/AndroidManifest.xml:35:13-76
+activity#com.google.android.gms.auth.api.signin.internal.SignInHubActivity
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:23:9-27:75
+	android:excludeFromRecents
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:25:13-46
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:26:13-37
+	android:theme
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:27:13-72
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:24:13-93
+service#com.google.android.gms.auth.api.signin.RevocationBoundService
+ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:33:9-37:51
+	android:exported
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:35:13-36
+	android:visibleToInstantApps
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:37:13-48
+	android:permission
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:36:13-107
+	android:name
+		ADDED from [com.google.android.gms:play-services-auth:20.7.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/562d9b3afdd10e0757208ae22c54a411/transformed/play-services-auth-20.7.0/AndroidManifest.xml:34:13-89
+uses-permission#com.google.android.providers.gsf.permission.READ_GSERVICES
+ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:5-98
+	android:name
+		ADDED from [com.google.android.recaptcha:recaptcha:18.6.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c0b2560d8c9c3b5d57caecb1abb72bf7/transformed/recaptcha-18.6.1/AndroidManifest.xml:9:22-95
+provider#com.google.firebase.provider.FirebaseInitProvider
+ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:23:9-28:39
+	android:authorities
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:25:13-72
+	android:exported
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:27:13-37
+	android:directBootAware
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:26:13-43
+	android:initOrder
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:28:13-36
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:24:13-77
+meta-data#com.google.firebase.components:com.google.firebase.FirebaseCommonKtxRegistrar
+ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:35:13-37:85
+	android:value
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:37:17-82
+	android:name
+		ADDED from [com.google.firebase:firebase-common:22.2.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/70a2c6ef602d98a13f28efcd8d48bbc2/transformed/firebase-common-22.2.0/AndroidManifest.xml:36:17-109
+activity#com.google.android.gms.common.api.GoogleApiActivity
+ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:9-22:45
+	android:exported
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:22:19-43
+	android:theme
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:21:19-78
+	android:name
+		ADDED from [com.google.android.gms:play-services-base:18.1.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/9abceb52c398270c1172f6cd6f274221/transformed/play-services-base-18.1.0/AndroidManifest.xml:20:19-85
+provider#androidx.startup.InitializationProvider
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:24:9-32:20
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+MERGED from [androidx.startup:startup-runtime:1.1.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ed4402a78491ae2e4cfaa2cd2d262b29/transformed/startup-runtime-1.1.1/AndroidManifest.xml:26:9-30:34
+	tools:node
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:28:13-31
+	android:authorities
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:26:13-68
+	android:exported
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:27:13-37
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:25:13-67
+meta-data#androidx.emoji2.text.EmojiCompatInitializer
+ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.emoji2:emoji2:1.3.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/d7900f9fe88b1d1f39a83470714094ba/transformed/emoji2-1.3.0/AndroidManifest.xml:30:17-75
+meta-data#androidx.lifecycle.ProcessLifecycleInitializer
+ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.lifecycle:lifecycle-process:2.6.2] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/c608fa83807d8a8e9a4d2826c8ac0549/transformed/lifecycle-process-2.6.2/AndroidManifest.xml:30:17-78
+meta-data#com.google.android.gms.version
+ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:21:9-23:69
+	android:value
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:23:13-66
+	android:name
+		ADDED from [com.google.android.gms:play-services-basement:18.9.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/3e4ad9732f01aee26f066b44bec293cb/transformed/play-services-basement-18.9.0/AndroidManifest.xml:22:13-58
+permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+permission#edu.uol.internshiptracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:22:5-24:47
+	android:protectionLevel
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:24:9-44
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:23:9-81
+uses-permission#${applicationId}.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+uses-permission#edu.uol.internshiptracker.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION
+ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:26:5-97
+	android:name
+		ADDED from [androidx.core:core:1.13.0] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/16cc0fefa50a235efd76a69d98bbce6f/transformed/core-1.13.0/AndroidManifest.xml:26:22-94
+meta-data#androidx.profileinstaller.ProfileInstallerInitializer
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:29:13-31:52
+	android:value
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:31:17-49
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:30:17-85
+receiver#androidx.profileinstaller.ProfileInstallReceiver
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:34:9-52:20
+	android:enabled
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:37:13-35
+	android:exported
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:38:13-36
+	android:permission
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:39:13-57
+	android:directBootAware
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:36:13-44
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:35:13-76
+intent-filter#action:name:androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:40:13-42:29
+action#androidx.profileinstaller.action.INSTALL_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:17-91
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:41:25-88
+intent-filter#action:name:androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:43:13-45:29
+action#androidx.profileinstaller.action.SKIP_FILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:17-85
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:44:25-82
+intent-filter#action:name:androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:46:13-48:29
+action#androidx.profileinstaller.action.SAVE_PROFILE
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:17-88
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:47:25-85
+intent-filter#action:name:androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:49:13-51:29
+action#androidx.profileinstaller.action.BENCHMARK_OPERATION
+ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:17-95
+	android:name
+		ADDED from [androidx.profileinstaller:profileinstaller:1.3.1] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/ea9df5f99cc6536cf20f0b2d3c4959e7/transformed/profileinstaller-1.3.1/AndroidManifest.xml:50:25-92
+activity#com.google.android.play.core.common.PlayCoreDialogWrapperActivity
+ADDED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:14:9-18:65
+	android:stateNotNeeded
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:17:13-42
+	android:exported
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:16:13-37
+	android:theme
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:18:13-62
+	android:name
+		ADDED from [com.google.android.play:core-common:2.0.3] /Users/mahboobhouse/.gradle/caches/9.1.0/transforms/68c557949a2c0fa03f712dc4c1fd6d37/transformed/core-common-2.0.3/AndroidManifest.xml:15:13-93

@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorAccent">#2E7D32</color>
+    <color name="colorBackground">#F5F7F5</color>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#003300</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A1C1E</color>
+    <color name="colorTextSecondary">#5F6368</color>
+    <color name="statusAppliedBg">#E3F2FD</color>
+    <color name="statusAppliedText">#1565C0</color>
+    <color name="statusInterviewBg">#FFF8E1</color>
+    <color name="statusInterviewText">#EF6C00</color>
+    <color name="statusOfferBg">#E8F5E9</color>
+    <color name="statusOfferText">#2E7D32</color>
+    <color name="statusRejectedBg">#FFEBEE</color>
+    <color name="statusRejectedText">#C62828</color>
+    <string name="action_logout">Logout</string>
+    <string name="add_application">Add Application</string>
+    <string name="app_name">UOL Internship Tracker</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_save">Save Application</string>
+    <string name="edit_application">Edit Application</string>
+    <string name="empty_applications">No applications yet</string>
+    <string name="firebase_database_url" translatable="false">https://uol-internship-tracker-70cb4-default-rtdb.firebaseio.com</string>
+    <string name="gcm_defaultSenderId" translatable="false">232183260250</string>
+    <string name="google_api_key" translatable="false">AIzaSyC6Dj1bPV9ZtGPmzyGgDsy7TGv2fMx3its</string>
+    <string name="google_app_id" translatable="false">1:232183260250:android:71140c7e185df1ffdda463</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyC6Dj1bPV9ZtGPmzyGgDsy7TGv2fMx3its</string>
+    <string name="google_storage_bucket" translatable="false">uol-internship-tracker-70cb4.firebasestorage.app</string>
+    <string name="hint_company">Company Name</string>
+    <string name="hint_email">Student Email</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="hint_password">Password (min 6 characters)</string>
+    <string name="hint_role">Role / Position</string>
+    <string name="label_applied_on">Applied On</string>
+    <string name="label_status">Application Status</string>
+    <string name="login_subtitle">Department of Software Engineering</string>
+    <string name="login_title">UOL Internship Tracker</string>
+    <string name="pick_date">Select Date</string>
+    <string name="project_id" translatable="false">uol-internship-tracker-70cb4</string>
+    <string name="remember_email">Remember my email</string>
+    <style name="Theme.UOLInternshipTracker" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/colorPrimary</item>
+        <item name="colorPrimaryDark">@color/colorPrimaryDark</item>
+        <item name="colorSecondary">@color/colorAccent</item>
+        <item name="android:windowBackground">@color/colorBackground</item>
+    </style>
+</resources>

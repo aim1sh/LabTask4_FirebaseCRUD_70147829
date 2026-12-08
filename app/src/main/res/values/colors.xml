@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#003300</color>
+    <color name="colorAccent">#2E7D32</color>
+    <color name="colorBackground">#F5F7F5</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorTextPrimary">#1A1C1E</color>
+    <color name="colorTextSecondary">#5F6368</color>
+
+    <!-- Status badge colors -->
+    <color name="statusAppliedBg">#E3F2FD</color>
+    <color name="statusAppliedText">#1565C0</color>
+    <color name="statusInterviewBg">#FFF8E1</color>
+    <color name="statusInterviewText">#EF6C00</color>
+    <color name="statusOfferBg">#E8F5E9</color>
+    <color name="statusOfferText">#2E7D32</color>
+    <color name="statusRejectedBg">#FFEBEE</color>
+    <color name="statusRejectedText">#C62828</color>
+</resources>

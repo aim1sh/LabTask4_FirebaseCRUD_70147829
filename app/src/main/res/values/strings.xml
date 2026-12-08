@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">UOL Internship Tracker</string>
+    <string name="login_title">UOL Internship Tracker</string>
+    <string name="login_subtitle">Department of Software Engineering</string>
+    <string name="hint_email">Student Email</string>
+    <string name="hint_password">Password (min 6 characters)</string>
+    <string name="remember_email">Remember my email</string>
+    <string name="btn_login">Log in</string>
+    <string name="btn_create_account">Create account</string>
+    <string name="add_application">Add Application</string>
+    <string name="edit_application">Edit Application</string>
+    <string name="hint_company">Company Name</string>
+    <string name="hint_role">Role / Position</string>
+    <string name="label_status">Application Status</string>
+    <string name="label_applied_on">Applied On</string>
+    <string name="pick_date">Select Date</string>
+    <string name="hint_notes">Notes (optional)</string>
+    <string name="btn_save">Save Application</string>
+    <string name="empty_applications">No applications yet</string>
+    <string name="action_logout">Logout</string>
+</resources>
